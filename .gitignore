@@ -1,0 +1,25 @@
+# Local environments and notebook state
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Market inputs and refreshed price cache
+/data/*.csv
+/nse_close.csv
+/r2_data.csv
+
+# Local settings, reports with student IDs, and editor files
+.env
+.env.*
+!.env.example
+/group_19.pdf
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
